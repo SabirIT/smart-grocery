@@ -1,0 +1,6 @@
+{
+  "name": "Smart Grocery",
+  "description": "Smart Grocery – Inventory, Billing & Business Management System with FEFO batch tracking, OCR product registration, QR labels, and barcode billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+package com.smartgrocery.enums;
+
+public enum ReportType {
+    SALES_SUMMARY,
+    PURCHASE_SUMMARY,
+    INVENTORY_VALUATION,
+    LOW_STOCK_ALERTS,
+    NEAR_EXPIRY_ALERTS,
+    EXPIRED_STOCK,
+    PROFIT_LOSS,
+    CUSTOMER_DUES,
+    SUPPLIER_PAYABLES
+}
